@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Weather Dashboard</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="learn.html">Learn More</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="home">
+    <h2>Check the Weather</h2>
+    <input type="text" placeholder="Enter city..." id="cityInput">
+    <button onclick="showWeather()">Get Weather</button>
+
+    <div id="weatherResult">
+      <!-- Weather details will appear here -->
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Weather Dashboard </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
